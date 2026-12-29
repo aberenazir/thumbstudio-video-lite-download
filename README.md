@@ -10,7 +10,7 @@ Windows 7, 8, 10 or 11 (about 83 MB)
 3. The app opens by itself, and there is an icon on the desktop.
 
 ### [⬇ Download for Mac](https://github.com/aberenazir/thumbstudio-video-lite-download/releases/latest/download/ThumbStudio-Video-Lite-Mac.dmg)
-Macs with an Apple chip: M1 or newer (about 136 MB)
+Macs with an Apple chip: M1 or newer (about 103 MB)
 
 1. Open the file and drag the app into **Applications**.
 2. Open it. If the Mac says it can't check the app, open **System Settings › Privacy & Security**, scroll down and click **Open Anyway**.
